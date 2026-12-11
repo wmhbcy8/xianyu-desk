@@ -1,0 +1,122 @@
+[
+  {
+    "id": "pr_001",
+    "event": "扬州枣林湾音乐盛典",
+    "venue": "扬州仪征世博园",
+    "date": "2026-11-28",
+    "face": 280,
+    "floor": 196,
+    "targetMin": 216,
+    "targetMax": 226,
+    "enabled": true,
+    "note": "于适/曾舜晞/余景天/喻言/安燊"
+  },
+  {
+    "id": "pr_002",
+    "event": "扬州枣林湾音乐盛典",
+    "venue": "扬州仪征世博园",
+    "date": "2026-11-28",
+    "face": 380,
+    "floor": 266,
+    "targetMin": 286,
+    "targetMax": 296,
+    "enabled": true,
+    "note": "于适/曾舜晞/余景天/喻言/安燊"
+  },
+  {
+    "id": "pr_003",
+    "event": "扬州枣林湾音乐盛典",
+    "venue": "扬州仪征世博园",
+    "date": "2026-11-28",
+    "face": 580,
+    "floor": 406,
+    "targetMin": 426,
+    "targetMax": 436,
+    "enabled": true,
+    "note": "于适/曾舜晞/余景天/喻言/安燊"
+  },
+  {
+    "id": "pr_004",
+    "event": "扬州枣林湾音乐盛典",
+    "venue": "扬州仪征世博园",
+    "date": "2026-11-28",
+    "face": 780,
+    "floor": 546,
+    "targetMin": 566,
+    "targetMax": 576,
+    "enabled": true,
+    "note": "于适/曾舜晞/余景天/喻言/安燊"
+  },
+  {
+    "id": "pr_005",
+    "event": "扬州枣林湾音乐盛典",
+    "venue": "扬州仪征世博园",
+    "date": "2026-11-28",
+    "face": 880,
+    "floor": 616,
+    "targetMin": 636,
+    "targetMax": 646,
+    "enabled": true,
+    "note": "于适/曾舜晞/余景天/喻言/安燊"
+  },
+  {
+    "id": "pr_006",
+    "event": "扬州枣林湾音乐盛典",
+    "venue": "扬州仪征世博园",
+    "date": "2026-11-29",
+    "face": 208,
+    "floor": 145.6,
+    "targetMin": 166,
+    "targetMax": 176,
+    "enabled": true,
+    "note": "张韶涵/倒二/杨坤/周蕙/隔壁老樊"
+  },
+  {
+    "id": "pr_007",
+    "event": "扬州枣林湾音乐盛典",
+    "venue": "扬州仪征世博园",
+    "date": "2026-11-29",
+    "face": 308,
+    "floor": 215.6,
+    "targetMin": 236,
+    "targetMax": 246,
+    "enabled": true,
+    "note": "张韶涵/倒二/杨坤/周蕙/隔壁老樊"
+  },
+  {
+    "id": "pr_008",
+    "event": "扬州枣林湾音乐盛典",
+    "venue": "扬州仪征世博园",
+    "date": "2026-11-29",
+    "face": 508,
+    "floor": 355.6,
+    "targetMin": 376,
+    "targetMax": 386,
+    "enabled": true,
+    "note": "张韶涵/倒二/杨坤/周蕙/隔壁老樊"
+  },
+  {
+    "id": "pr_009",
+    "event": "扬州枣林湾音乐盛典",
+    "venue": "扬州仪征世博园",
+    "date": "2026-11-29",
+    "face": 708,
+    "floor": 495.6,
+    "targetMin": 516,
+    "targetMax": 526,
+    "enabled": true,
+    "note": "张韶涵/倒二/杨坤/周蕙/隔壁老樊"
+  },
+  {
+    "id": "pr_010",
+    "event": "扬州枣林湾音乐盛典",
+    "venue": "扬州仪征世博园",
+    "date": "2026-11-29",
+    "face": 808,
+    "floor": 565.6,
+    "targetMin": 586,
+    "targetMax": 596,
+    "enabled": true,
+    "note": "张韶涵/倒二/杨坤/周蕙/隔壁老樊"
+  }
+]
